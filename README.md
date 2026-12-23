@@ -15,7 +15,7 @@ Related biosignals (ECG/EEG/PPG/etc.) are also included for broader context.
 - [Modeling (Feature Extraction / Foundation Models) & Classification](#-modeling-feature-extraction--foundation-models--classification)
   - [Foundation Models](#-foundation-models)
   - [Task Models](#-task-models)
-  - [World Models and Reasoning Models](#-world-models-and-reasoning-models)
+  - [World Models and Reasoning Models](#world-models-and-reasoning-models)
 - [Evaluation](#-evaluation)
 - [Research Toolboxes](#-research-toolboxes)
 - [Related works](#related-works)
