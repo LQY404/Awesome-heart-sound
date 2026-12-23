@@ -16,6 +16,7 @@ Related biosignals (ECG/EEG/PPG/etc.) are also included for broader context.
   - [Foundation Models](#-foundation-models)
   - [Task Models](#-task-models)
   - [World Models and Reasoning Models](#world-models-and-reasoning-models)
+  - [Signal Generative Models](#signal-generative-models)
 - [Evaluation](#-evaluation)
 - [Research Toolboxes](#-research-toolboxes)
 - [Related works](#related-works)
@@ -406,6 +407,11 @@ Notice: this dataset includes three open-source datasets and one authors’datas
 
 ##  World Models and Reasoning Models
 
+### • EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis
+- Paper: https://www.alphaxiv.org/pdf/2610.34609
+- code: https://github.com/zhuqh19/EchoPed-Agent
+- AAAI2027
+  
 ### • AUDIO-R1: AUDIO REASONING THROUGH REINFORCEMENT LEARNING ON SELF-SUPERVISED TASKS
 - Paper: https://www.alphaxiv.org/pdf/2610.34609
 - code: https://ijihoon98.github.io/Audio-R1/
@@ -416,6 +422,12 @@ Notice: this dataset includes three open-source datasets and one authors’datas
 - code: None
 - arxiv2026.09
 
+## Signal Generative Models
+
+### • A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation
+- Paper: https://www.alphaxiv.org/abs/2612.24164
+- code: https://github.com/THU-NeuroML/OmniCardio
+- arxiv2026.10
 
 ---
 
