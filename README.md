@@ -404,7 +404,7 @@ Notice: this dataset includes three open-source datasets and one authors’datas
 
 ---
 
-##  World Models
+##  World Models and Reasoning Models
 
 ### • AUDIO-R1: AUDIO REASONING THROUGH REINFORCEMENT LEARNING ON SELF-SUPERVISED TASKS
 - Paper: https://www.alphaxiv.org/pdf/2610.34609
