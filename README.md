@@ -15,7 +15,7 @@ Related biosignals (ECG/EEG/PPG/etc.) are also included for broader context.
 - [Modeling (Feature Extraction / Foundation Models) & Classification](#-modeling-feature-extraction--foundation-models--classification)
   - [Foundation Models](#-foundation-models)
   - [Task Models](#-task-models)
-  - [World Models](#-world-models)
+  - [World Models and Reasoning Models](#-world-models-and-reasoning-models)
 - [Evaluation](#-evaluation)
 - [Research Toolboxes](#-research-toolboxes)
 - [Related works](#related-works)
@@ -406,6 +406,11 @@ Notice: this dataset includes three open-source datasets and one authors’datas
 
 ##  World Models
 
+### • AUDIO-R1: AUDIO REASONING THROUGH REINFORCEMENT LEARNING ON SELF-SUPERVISED TASKS
+- Paper: https://www.alphaxiv.org/pdf/2610.34609
+- code: https://ijihoon98.github.io/Audio-R1/
+- arxiv2026.10
+  
 ### • A world model simulates the latent dynamics of human health
 - Paper: https://www.medrxiv.org/content/10.64898/2026.09.19.26363460v3
 - code: None
