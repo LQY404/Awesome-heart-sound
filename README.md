@@ -407,6 +407,11 @@ Notice: this dataset includes three open-source datasets and one authors’datas
 
 ##  World Models and Reasoning Models
 
+### • EchoACE: Action-Centric Embodied Echocardiography Foundation Model
+- Paper: https://www.alphaxiv.org/pdf/2611.38584
+- code: None
+- arxiv2026.11
+  
 ### • EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis
 - Paper: https://www.alphaxiv.org/pdf/2610.34609
 - code: https://github.com/zhuqh19/EchoPed-Agent
@@ -483,6 +488,11 @@ https://github.com/facebookresearch/fairseq
 ---
 
 # Related works
+
+### • SoundingBoxes: What, When, and Where Sounds Occur in Videos
+- Paper: https://arxiv.org/abs/2612.17343
+- Code: None
+- arxiv2612
 
 ### • Domain Knowledge is Power: Leveraging Physiological Priors for Self-Supervised Representation Learning in Electrocardiography
 - Paper: https://arxiv.org/pdf/2509.08116
