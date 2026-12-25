@@ -489,6 +489,11 @@ https://github.com/facebookresearch/fairseq
 
 # Related works
 
+### • FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning
+- Paper: alphaxiv.org/pdf/2612.15171
+- Code: github.com/HuangMengyu/FAIRER_AAAI2027
+- AAAI2027
+
 ### • SoundingBoxes: What, When, and Where Sounds Occur in Videos
 - Paper: https://arxiv.org/abs/2612.17343
 - Code: None
