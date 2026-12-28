@@ -407,6 +407,16 @@ Notice: this dataset includes three open-source datasets and one authors’datas
 
 ##  World Models and Reasoning Models
 
+### • Mind World Models: Joint Learning of Motor EEG Representations and Action-Conditioned World Dynamics
+- Paper: https://arxiv.org/abs/2611.27029
+- code: None
+- ICLR2027
+
+### • EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents
+- Paper: alphaxiv.org/pdf/2611.37877
+- code: https://github.com/xy-liang22/EchoMERIT
+- arxiv2026.11
+
 ### • EchoACE: Action-Centric Embodied Echocardiography Foundation Model
 - Paper: https://www.alphaxiv.org/pdf/2611.38584
 - code: None
@@ -428,6 +438,11 @@ Notice: this dataset includes three open-source datasets and one authors’datas
 - arxiv2026.09
 
 ## Signal Generative Models
+
+### • DBFM: DUAL-BAND FLOW MATCHING FOR ECG SUPER-RESOLUTION
+- Paper: https://www.alphaxiv.org/pdf/2611.32375
+- code: None
+- arxiv2026.11
 
 ### • A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation
 - Paper: https://www.alphaxiv.org/abs/2612.24164
@@ -488,6 +503,16 @@ https://github.com/facebookresearch/fairseq
 ---
 
 # Related works
+
+### • PurCA: a physics-based generative model for cardiac digital twins
+- Paper: https://www.alphaxiv.org/pdf/2612.19380
+- Code: None
+- arxiv2612
+
+### • CARDIOPEGM: MOTION-AWARE MASKED PRETRAINING AND PHASE-EVENT GATED MEMORY FOR ECHOCARDIOGRAPHIC VIDEO SEGMENTATION
+- Paper: alphaxiv.org/pdf/2612.40909
+- Code: None
+- arxiv2612
 
 ### • FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning
 - Paper: alphaxiv.org/pdf/2612.15171
