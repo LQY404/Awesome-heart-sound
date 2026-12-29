@@ -203,6 +203,18 @@ Notice: this dataset includes three open-source datasets and one authors’datas
 
 ## 🧱 Foundation Models
     
+### • MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data
+- Paper: https://arxiv.org/abs/2612.24072
+- Code: https://mind.eeg.fm/
+- arxiv2026.12
+- EEG
+    
+### • A PHYSIOLOGY-AWARE HIERARCHICAL FOUNDATION MODEL FOR LONG-CONTEXT WAVEFORM REPRESENTATION LEARNING
+- Paper: https://www.alphaxiv.org/pdf/2612.43871
+- Code: None
+- ICLR2027
+- PPG
+    
 ### • MS-ECG-FM: Towards a More Universal Electrocardiogram Foundation Model for Health Monitoring using Multi-source Contrastive Learning
 - Paper: https://www.alphaxiv.org/pdf/2610.07662
 - Code: None
@@ -438,6 +450,11 @@ Notice: this dataset includes three open-source datasets and one authors’datas
 - arxiv2026.09
 
 ## Signal Generative Models
+
+### • Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching
+- Paper: alphaxiv.org/abs/2612.41938
+- code: None
+- arxiv2026.12
 
 ### • DBFM: DUAL-BAND FLOW MATCHING FOR ECG SUPER-RESOLUTION
 - Paper: https://www.alphaxiv.org/pdf/2611.32375
