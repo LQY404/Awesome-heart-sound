@@ -203,6 +203,12 @@ Notice: this dataset includes three open-source datasets and one authors’datas
 
 ## 🧱 Foundation Models
     
+### • AudioFM: Towards General Purpose Audio Representation Learning
+- Paper: https://arxiv.org/abs/2612.24072
+- Code: None (waiting...)
+- ICLR2027
+- General
+    
 ### • MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data
 - Paper: https://arxiv.org/abs/2612.24072
 - Code: https://mind.eeg.fm/
