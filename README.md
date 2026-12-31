@@ -247,7 +247,7 @@ Notice: this dataset includes three open-source datasets and one authors’datas
   
 ### • Benchmarking ECG Foundational Models: A Reality Check Across Clinical Tasks
 - Paper: https://openreview.net/attachment?id=xXRqWpt3Xr&name=pdf
-- Code: None (waiting...)
+- Code: https://github.com/AI4HealthUOL/ecg-fm-benchmarking
 - ICLR2026
 - ECG
   
@@ -520,6 +520,16 @@ https://github.com/facebookresearch/fairseq
 ---
 
 # Related works
+
+### • Scalable Patch-Level Self-Supervised Learning
+- Paper: https://arxiv.org/abs/2610.10013
+- Code: None
+- ICLR2027
+
+### • GLOBAL AVERAGE PRECISION FOR REPRESENTATION LEARNING
+- Paper: https://arxiv.org/abs/2610.09863
+- Code: None
+- ICLR2027
 
 ### • PurCA: a physics-based generative model for cardiac digital twins
 - Paper: https://www.alphaxiv.org/pdf/2612.19380
